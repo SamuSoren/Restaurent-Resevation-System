@@ -1,6 +1,6 @@
 # 🍽️ Restaurant Reservation & Table Management System
 
-🔗 **Live demo:** https://YOUR-USERNAME.github.io/restaurant-reservation-system/
+🔗 **Live demo:** https://SamuSoren.github.io/restaurant-reservation-system/
 
 A single-page web app built with React that helps restaurant staff book tables, track reservations, and see which tables are free at any date and time. It prevents double bookings by checking table availability and only offers tables that can seat the party size.
 
