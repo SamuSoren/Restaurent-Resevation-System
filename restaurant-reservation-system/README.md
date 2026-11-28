@@ -82,6 +82,4 @@ Reservations are stored in each visitor's own browser, so data isn't shared betw
 - User login for staff
 - Email or SMS confirmations
 
-## License
 
-This project is open source and available under the [MIT License](LICENSE).
